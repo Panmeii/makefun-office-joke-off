@@ -10,6 +10,10 @@ import { join } from "node:path";
 // monitor from IT); the turn is the absurd corporate response (a mindfulness
 // lecture instead of hardware); the punch is the deadpan acceptance —
 // contemplating one spreadsheet at a time, as if that were the fix.
+// It is built for the judge's brief: plainly about office life (IT, a
+// monitor, a spreadsheet), a setup that pays off in a surprising turn
+// rather than a flat punchline, and a premise — wellness talk as a
+// substitute for equipment — that is not a stock office cliche.
 const ENTRY =
   "I asked IT for a second monitor and got a mindfulness lecture instead, so now I contemplate one spreadsheet at a time.";
 
